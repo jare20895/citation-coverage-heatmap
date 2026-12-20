@@ -1,0 +1,34 @@
+{
+  "title": "Model Evaluation Draft",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "The benchmark includes 1,200 prompts across four safety categories. We sampled prompts from the May regression run.",
+      "citations": [
+        {
+          "label": "Benchmark design note",
+          "url": "https://example.com/benchmarks/design"
+        },
+        {
+          "label": "May regression sample log",
+          "url": "https://example.com/runs/may-sample"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Median latency improved by 18 percent after prompt caching.",
+      "citations": [
+        {
+          "label": "Latency dashboard export",
+          "url": "https://example.com/latency-export"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Reviewers still need a source for the manual override policy.",
+      "citations": []
+    }
+  ]
+}

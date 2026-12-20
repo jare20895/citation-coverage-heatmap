@@ -1,0 +1,51 @@
+{
+  "title": "Model Evaluation Draft",
+  "overall_status": "missing",
+  "summary": {
+    "paragraph_count": 3,
+    "strong_count": 2,
+    "weak_count": 0,
+    "missing_count": 1,
+    "average_coverage_ratio": 0.67
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "p1",
+      "claim_count": 2,
+      "citation_count": 2,
+      "coverage_ratio": 1.0,
+      "status": "strong",
+      "heat": "green",
+      "notes": [
+        "Coverage is proportionate to the number of claims.",
+        "Each claim can plausibly map to a source."
+      ],
+      "preview": "The benchmark includes 1,200 prompts across four safety categories. We sampled prompts from t..."
+    },
+    {
+      "paragraph_id": "p2",
+      "claim_count": 1,
+      "citation_count": 1,
+      "coverage_ratio": 1.0,
+      "status": "strong",
+      "heat": "green",
+      "notes": [
+        "Coverage is proportionate to the number of claims.",
+        "Each claim can plausibly map to a source."
+      ],
+      "preview": "Median latency improved by 18 percent after prompt caching."
+    },
+    {
+      "paragraph_id": "p3",
+      "claim_count": 1,
+      "citation_count": 0,
+      "coverage_ratio": 0.0,
+      "status": "missing",
+      "heat": "red",
+      "notes": [
+        "No citations were provided for this paragraph."
+      ],
+      "preview": "Reviewers still need a source for the manual override policy."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Broken Draft",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "This paragraph has malformed citations.",
+      "citations": "source-a"
+    }
+  ]
+}

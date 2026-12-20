@@ -1,0 +1,23 @@
+{
+  "title": "Release Summary",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "The release shipped on Friday.",
+      "citations": [
+        {
+          "label": "Release calendar"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Support volume dropped on Saturday. Customer sentiment improved on Monday. Triage throughput stabilized by Tuesday.",
+      "citations": [
+        {
+          "label": "Weekly support report"
+        }
+      ]
+    }
+  ]
+}
